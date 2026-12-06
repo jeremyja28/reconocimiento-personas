@@ -120,7 +120,7 @@ reconocimiento-personas/
 
 El archivo `modelo_rostros.pt` no está en el repositorio porque se entrenó con datos biométricos. Para ejecutar la aplicación sin reentrenar:
 
-1. Descargar `modelo_rostros.pt` de la carpeta de Google Drive compartida con el docente: https://drive.google.com/drive/folders/1fuz7i_cM3f2d4MG0yMn2BnAmMoRwJUYH?usp=sharing
+1. Descargar `modelo_rostros.pt` de la carpeta de Google Drive compartida con el docente a través del aula virtual (Moodle). El enlace no se publica en este repositorio abierto para resguardar los datos biométricos y consentimientos firmados.
 2. Copiarlo en la carpeta `models/` del proyecto, de modo que quede en `models/modelo_rostros.pt`.
 
 La misma carpeta de Drive contiene el dataset (`data.zip`) y los consentimientos informados firmados.
