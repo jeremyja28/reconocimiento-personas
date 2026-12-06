@@ -1,0 +1,19 @@
+# Datos y modelos: contienen rostros de personas (datos biometricos), no se publican
+data/
+data.zip
+models/
+*.pt
+
+# Configuracion local de cada equipo y archivos personales
+.env
+docs/consentimientos_firmados/
+capturas/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/

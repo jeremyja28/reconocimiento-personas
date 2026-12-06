@@ -1,0 +1,24 @@
+# Probado con Python 3.13.
+
+# --- Aplicacion en vivo (src/ y scripts/) ---
+torch==2.15.0
+torchvision==0.29.2
+# Variante de OpenCV con soporte de ventanas; es la que exige MediaPipe.
+opencv-contrib-python==4.14.0.94
+mediapipe==1.2.3
+python-dotenv==1.2.4
+numpy==2.5.5
+
+# --- Notebook de entrenamiento ---
+scikit-learn==1.9.1
+matplotlib==3.11.2
+notebook==7.6.5
+# Dependencias de Grad-CAM
+ttach==0.0.3
+tqdm==4.70.1
+
+# Grad-CAM (pytorch-grad-cam) se instala aparte, despues de este archivo:
+#     python -m pip install --no-deps grad-cam==1.5.7
+# Motivo: declara como dependencia opencv-python-headless, una variante de
+# OpenCV sin ventanas que sobrescribe a la anterior y deja cv2.imshow sin
+# funcionar. Con --no-deps se instala solo la libreria.
